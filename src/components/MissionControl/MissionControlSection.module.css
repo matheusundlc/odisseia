@@ -1,0 +1,227 @@
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6.5rem 2.5rem;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(3, 4, 5, 0.06) 0%,
+    transparent 16%,
+    transparent 84%,
+    rgba(3, 4, 5, 0.06) 100%
+  );
+}
+
+.card {
+  width: min(960px, 100%);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface-elevated);
+  box-shadow: var(--shadow-soft);
+  padding: 2.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  transition: border-color 0.6s var(--ease), box-shadow 0.6s var(--ease), transform 0.6s var(--ease);
+}
+
+.card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-card);
+  transform: translateY(-6px);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--bronze-light);
+  letter-spacing: 0.30em;
+  text-transform: uppercase;
+  font-size: 0.80rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.8vw, 2.4rem);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* --- Grid de painéis --- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.panel {
+  padding: 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: 160px;
+  transition: border-color 0.4s var(--ease);
+}
+
+.panel:hover {
+  border-color: var(--border-strong);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.panelLabel {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.70rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--bronze-light);
+}
+
+.panelLink {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.4s var(--ease);
+}
+
+.panelLink:hover {
+  color: var(--bronze-light);
+}
+
+.panelStat {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+}
+
+.panelList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+}
+
+.panelItem {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.panelMore {
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  letter-spacing: 0.01em;
+}
+
+.panelEmpty {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.80rem;
+  color: var(--text-muted);
+  line-height: 1.8;
+}
+
+/* --- Painel de foco --- */
+
+.focusPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.focusTimer {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--text-secondary);
+  transition: color 0.6s var(--ease);
+}
+
+.focusTimer.focusTimerRunning {
+  color: var(--bronze-light);
+}
+
+.focusHint {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.focusBtn {
+  all: unset;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.9rem;
+  text-align: center;
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
+  margin-top: auto;
+}
+
+.focusBtn:hover {
+  border-color: var(--bronze-light);
+  color: var(--bronze-light);
+}
+
+/* --- CTA principal --- */
+
+.cta {
+  display: block;
+  text-align: center;
+  padding: 0.9rem 2rem;
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-md);
+  background: rgba(200, 155, 99, 0.06);
+  color: var(--bronze-light);
+  text-decoration: none;
+  font-size: 0.88rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+
+.cta:hover {
+  background: rgba(200, 155, 99, 0.12);
+  border-color: var(--bronze);
+}

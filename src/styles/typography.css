@@ -1,0 +1,74 @@
+/* Tipografia global para páginas internas (/dashboard, /agenda, /pomodoro, /tasks) */
+
+/* Fonte já importada em index.css — não importar de novo aqui */
+
+body {
+  font-family: "Cormorant Garamond", serif;
+}
+
+.page-header h2 {
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+  margin: 0 0 0.4rem;
+}
+
+.page-header p {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin: 0;
+}
+
+.sidebar-brand h1 {
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.card h3 {
+  font-family: var(--font-ui);
+  font-size: 0.80rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+}
+
+.badge {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+}
+
+.timer-display {
+  font-size: clamp(3.5rem, 10vw, 5.5rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--bronze-light);
+  line-height: 1;
+  margin: 1.2rem 0 2rem;
+}
+
+.stat-number {
+  display: block;
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--bronze-light);
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+
+.stat-label {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.10em;
+}

@@ -1,0 +1,216 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  text-align: center;
+  width: min(480px, 100%);
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.80rem;
+  letter-spacing: 0.30em;
+  text-transform: uppercase;
+  color: var(--bronze-light);
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.01em;
+}
+
+.timer {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(5rem, 18vw, 10rem);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--bronze-light);
+  transition: color 0.4s var(--ease);
+}
+
+.timer.complete {
+  color: var(--text-muted);
+}
+
+.progressTrack {
+  width: 100%;
+  height: 2px;
+  background: var(--border-strong);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  background: var(--bronze);
+  border-radius: 1px;
+  transition: width 1s linear;
+}
+
+.duration {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.durationBtn {
+  all: unset;
+  cursor: pointer;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.durationBtn:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  color: var(--text-secondary);
+}
+
+.durationBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.durationBtn:focus-visible {
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}
+
+.durationLabel {
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  min-width: 4rem;
+  text-align: center;
+}
+
+.subjectInput {
+  width: 100%;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  padding: 0.6rem 0.9rem;
+  outline: none;
+  text-align: center;
+  transition: border-color 0.25s var(--ease);
+}
+
+.subjectInput:focus {
+  border-color: var(--border-accent);
+}
+
+.subjectInput::placeholder {
+  color: var(--text-muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.complete {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  letter-spacing: 0.10em;
+  color: var(--bronze-light);
+  text-transform: uppercase;
+}
+
+.btnPrimary {
+  all: unset;
+  cursor: pointer;
+  padding: 0.6rem 1.6rem;
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ui);
+  font-size: 0.80rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bronze-light);
+  background: rgba(200, 155, 99, 0.06);
+  transition: background 0.4s var(--ease), border-color 0.4s var(--ease);
+}
+
+.btnPrimary:hover {
+  background: rgba(200, 155, 99, 0.12);
+  border-color: var(--bronze);
+}
+
+.btnPrimary:focus-visible {
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}
+
+.btnSecondary {
+  all: unset;
+  cursor: pointer;
+  padding: 0.6rem 1.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ui);
+  font-size: 0.80rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.btnSecondary:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.btnSecondary:focus-visible {
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}
+
+.btnGhost {
+  all: unset;
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.btnGhost:hover {
+  border-color: var(--border);
+  color: var(--text-secondary);
+}
+
+.btnGhost:focus-visible {
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}

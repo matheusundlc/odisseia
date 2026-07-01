@@ -1,0 +1,43 @@
+{
+  "common": {
+    "language": "Language"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "agenda": "Agenda",
+    "pomodoro": "Pomodoro",
+    "tasks": "Tasks",
+    "brand": "ODISSEIA"
+  },
+  "quickNav": {
+    "universe": "Universe",
+    "journey": "Journey",
+    "mission": "Mission",
+    "focus": "Focus",
+    "missionControl": "Mission Control"
+  },
+  "hero": {
+    "odisseia": "ODISSEIA",
+    "title": "Every day is another step into the unknown.",
+    "subtitle": "Silence first. A distant horizon second. The journey begins in stillness.",
+    "scrollHint": "Scroll to begin your journey."
+  },
+  "journey": {
+    "label": "Journey",
+    "text": "A calm horizon. A quiet arrival. The universe opens slowly."
+  },
+  "mission": {
+    "label": "Today's Mission",
+    "title": "To move gently toward clarity.",
+    "text": "There are no loud signals here, only the quiet architecture of attention."
+  },
+  "focus": {
+    "label": "Focus",
+    "title": "The next chamber is being prepared.",
+    "text": "Only the structure is visible now. The rest will arrive in time."
+  },
+  "missionControl": {
+    "label": "Mission Control",
+    "title": "The station is waiting."
+  }
+}

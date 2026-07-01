@@ -1,0 +1,43 @@
+{
+  "common": {
+    "language": "Idioma"
+  },
+  "navigation": {
+    "dashboard": "Painel",
+    "agenda": "Agenda",
+    "pomodoro": "Pomodoro",
+    "tasks": "Tarefas",
+    "brand": "ODISSEIA"
+  },
+  "quickNav": {
+    "universe": "Universo",
+    "journey": "Jornada",
+    "mission": "Missão",
+    "focus": "Foco",
+    "missionControl": "Central de Controle"
+  },
+  "hero": {
+    "odisseia": "ODISSEIA",
+    "title": "Cada dia é outro passo para o desconhecido.",
+    "subtitle": "Silêncio primeiro. Um horizonte distante em segundo. A jornada começa na quietude.",
+    "scrollHint": "Role para começar sua jornada."
+  },
+  "journey": {
+    "label": "Jornada",
+    "text": "Um horizonte calmo. Uma chegada tranquila. O universo se abre lentamente."
+  },
+  "mission": {
+    "label": "Missão do Dia",
+    "title": "Mover-se suavemente em direção à clareza.",
+    "text": "Não há sinais altos aqui, apenas a arquitetura silenciosa da atenção."
+  },
+  "focus": {
+    "label": "Foco",
+    "title": "A próxima câmara está sendo preparada.",
+    "text": "Apenas a estrutura é visível agora. O resto chegará no tempo certo."
+  },
+  "missionControl": {
+    "label": "Central de Controle",
+    "title": "A estação está esperando."
+  }
+}

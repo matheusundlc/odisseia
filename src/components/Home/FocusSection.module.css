@@ -1,0 +1,162 @@
+.section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6.5rem 2.5rem;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(3, 4, 5, 0.06) 0%,
+    transparent 16%,
+    transparent 84%,
+    rgba(3, 4, 5, 0.06) 100%
+  );
+}
+
+/* Timer flutua sem card — diretamente sobre o universo */
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--bronze-light);
+  letter-spacing: 0.30em;
+  text-transform: uppercase;
+  font-size: 0.80rem;
+}
+
+/* O instrumento principal */
+.timer {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(5rem, 14vw, 9rem);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: var(--bronze-light);
+  transition: color 0.6s var(--ease);
+}
+
+.timer.running {
+  color: var(--text-primary);
+}
+
+/* Controle de duração */
+.duration {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.durationBtn {
+  all: unset;
+  cursor: pointer;
+  width: 1.8rem;
+  height: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1;
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.durationBtn:hover {
+  border-color: var(--bronze-light);
+  color: var(--bronze-light);
+}
+
+.durationBtn:focus-visible {
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}
+
+.durationLabel {
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  min-width: 4rem;
+  text-align: center;
+}
+
+/* Botões de controle */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.btn {
+  all: unset;
+  cursor: pointer;
+  padding: 0.55rem 1.4rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ui);
+  font-size: 0.80rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease), background 0.4s var(--ease);
+}
+
+.btn:hover {
+  border-color: var(--bronze-light);
+  color: var(--bronze-light);
+  background: rgba(200, 155, 99, 0.06);
+}
+
+.btn:focus-visible {
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}
+
+.btnGhost {
+  background: transparent;
+  color: var(--text-muted);
+  border-color: transparent;
+}
+
+.btnGhost:hover {
+  border-color: var(--border);
+  color: var(--text-secondary);
+  background: transparent;
+}
+
+.complete {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.80rem;
+  font-weight: 500;
+  letter-spacing: 0.10em;
+  color: var(--bronze-light);
+  text-transform: uppercase;
+}
+
+.expand {
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.4s var(--ease);
+}
+
+.expand:hover {
+  color: var(--bronze-light);
+}

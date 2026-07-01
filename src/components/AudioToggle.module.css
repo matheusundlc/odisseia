@@ -1,0 +1,23 @@
+.toggle {
+  position: fixed;
+  top: 1.4rem;
+  right: 5.5rem;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 1.94rem;
+  padding: 0;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.toggle:hover {
+  border-color: var(--border-strong);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,102 @@
+/* ============================================================
+   ODISSEIA — Single source of truth for all design tokens.
+   All components must use these variables exclusively.
+   Never hardcode hex values outside this file.
+   ============================================================ */
+
+:root {
+  /* --- Background --- */
+  --bg:              #030405;
+  --bg-secondary:    #08090c;
+
+  /* --- Bronze accent --- */
+  --bronze:          #c89b63;
+  --bronze-light:    #e5bc87;
+  --bronze-dark:     #8a6a42;
+
+  /* --- Text --- */
+  --text-primary:    #f2e9dd;
+  --text-secondary:  #beb4a6;
+  --text-lighter:    #c8bbaa;
+  --text-soft:       #e8ddd0;
+  --text-muted:      #8a7f6f;
+  --ink:             #0f1411;
+
+  /* --- Surfaces (dark glass) --- */
+  --surface:          rgba(3, 4, 5, 0.55);
+  --surface-elevated: rgba(3, 4, 5, 0.75);
+  --surface-subtle:   rgba(3, 4, 5, 0.44);
+  --surface-nav:      rgba(3, 4, 5, 0.82);
+
+  /* --- Glass (white glass — use sparingly) --- */
+  --glass:            rgba(255, 255, 255, 0.04);
+
+  /* --- Borders --- */
+  --border:           rgba(255, 255, 255, 0.10);
+  --border-strong:    rgba(255, 255, 255, 0.16);
+  --border-accent:    rgba(200, 155, 99, 0.24);
+
+  /* --- Feedback --- */
+  --danger:           #f87171;
+  --danger-light:     #fca5a5;
+  --danger-bg:        #2a1818;
+  --danger-border:    #3b2020;
+
+  /* --- Elevation --- */
+  --shadow-soft:      0 24px 80px rgba(0, 0, 0, 0.28);
+  --shadow-card:      0 12px 32px rgba(200, 155, 99, 0.08);
+
+  /* --- Shape --- */
+  --radius-lg:        28px;
+  --radius-md:        18px;
+  --radius-sm:        12px;
+
+  /* --- Spacing --- */
+  --space-1:   0.75rem;
+  --space-2:   1rem;
+  --space-3:   1.5rem;
+  --space-4:   2rem;
+  --space-5:   3rem;
+  --space-6:   5rem;
+
+  /* --- Motion --- */
+  --ease:       cubic-bezier(0.22, 1, 0.36, 1);
+  --transition: 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Lenis gerencia todo o scroll — desativa o nativo para evitar conflito */
+html {
+  scroll-behavior: auto;
+}
+
+/* --- Typography --- */
+/* Display: grandes títulos, timers, headings de seção */
+/* UI: navegação, labels, stats, captions — legível em qualquer tamanho */
+:root {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #000102 0%, var(--bg) 48%, #010203 100%);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+section {
+  position: relative;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+}

@@ -1,0 +1,18 @@
+/* Shared card base — used across inner pages via className="card".
+   Page-specific card variants live in each page's .module.css file. */
+
+.card {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  transition: border-color 0.4s var(--ease);
+}
+
+.card:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.card h3 {
+  margin: 0 0 1rem;
+}

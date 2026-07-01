@@ -1,0 +1,226 @@
+.aurora {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+/* All orbs: absolute-positioned, elliptical (width ≠ height for organic feel),
+   mix-blend-mode: screen. No will-change — only CSS keyframe transforms,
+   which the browser composites on the GPU automatically. */
+
+.orbOne, .orbTwo, .orbThree, .orbFour, .orbFive,
+.orbSix, .orbSeven, .orbEight, .orbNine, .orbTen {
+  position: absolute;
+  border-radius: 50%;
+  mix-blend-mode: screen;
+  will-change: transform;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   TIER 1 — STRUCTURAL
+   Large background haze. Atmospheric, not visible as a "blob".
+   Both orbs stay inside the bronze/copper family — variation
+   comes from value and saturation only, never hue.
+   ═══════════════════════════════════════════════════════════════ */
+
+.orbSix {
+  width: 95rem;
+  height: 70rem;
+  right: -28rem;
+  top: -20rem;
+  background: radial-gradient(ellipse at 40% 40%, rgba(120, 75, 30, 0.35), transparent 72%);
+  filter: blur(80px);
+  opacity: 0.07;
+  animation: driftSix 54s ease-in-out infinite alternate;
+}
+
+.orbSeven {
+  width: 90rem;
+  height: 64rem;
+  left: -32rem;
+  bottom: -18rem;
+  background: radial-gradient(ellipse at 60% 55%, rgba(150, 105, 55, 0.32), transparent 70%);
+  filter: blur(76px);
+  opacity: 0.065;
+  animation: driftSeven 48s ease-in-out infinite alternate;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   TIER 2 — EMISSION CLOUDS
+   Main visible nebulae. Elliptical shapes break the "perfect circle"
+   appearance. Dual-layer gradient (bright knot + ambient wash) gives
+   internal density variation without extra filter cost.
+   Opacities kept at 0.10–0.12 to avoid overpowering the starfield.
+   Only blur() — no SVG filters, which would force per-frame rasterization.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* orbOne — amber-bronze emission cloud */
+.orbOne {
+  width: 58rem;
+  height: 40rem;
+  left: -12rem;
+  top: 2rem;
+  background:
+    radial-gradient(circle at 38% 35%, rgba(210, 140, 60, 0.32) 0%, transparent 45%),
+    radial-gradient(ellipse at 55% 55%, rgba(150, 85, 30, 0.18) 0%, transparent 72%);
+  filter: blur(55px);
+  opacity: 0.12;
+  animation: driftOne 28s ease-in-out infinite alternate;
+}
+
+/* orbTwo — copper-warm cloud */
+.orbTwo {
+  width: 50rem;
+  height: 36rem;
+  right: -10rem;
+  top: 12rem;
+  background:
+    radial-gradient(circle at 42% 40%, rgba(195, 120, 55, 0.30) 0%, transparent 45%),
+    radial-gradient(ellipse at 56% 58%, rgba(115, 65, 28, 0.16) 0%, transparent 72%);
+  filter: blur(52px);
+  opacity: 0.11;
+  animation: driftTwo 36s ease-in-out infinite alternate;
+}
+
+/* orbThree — dusty gold cloud */
+.orbThree {
+  width: 46rem;
+  height: 34rem;
+  left: 28%;
+  bottom: -10rem;
+  background:
+    radial-gradient(circle at 40% 38%, rgba(200, 160, 80, 0.28) 0%, transparent 44%),
+    radial-gradient(ellipse at 54% 56%, rgba(130, 95, 38, 0.14) 0%, transparent 72%);
+  filter: blur(50px);
+  opacity: 0.11;
+  animation: driftThree 42s ease-in-out infinite alternate;
+}
+
+/* orbFour — deep rust sienna cloud */
+.orbFour {
+  width: 52rem;
+  height: 38rem;
+  right: 8%;
+  bottom: 5rem;
+  background:
+    radial-gradient(circle at 36% 42%, rgba(185, 110, 55, 0.30) 0%, transparent 44%),
+    radial-gradient(ellipse at 58% 56%, rgba(105, 55, 22, 0.16) 0%, transparent 72%);
+  filter: blur(54px);
+  opacity: 0.11;
+  animation: driftFour 32s ease-in-out infinite alternate;
+}
+
+/* orbFive — champagne-bronze dust cloud */
+.orbFive {
+  width: 44rem;
+  height: 32rem;
+  left: 15%;
+  top: 20%;
+  background:
+    radial-gradient(circle at 40% 40%, rgba(220, 190, 130, 0.26) 0%, transparent 44%),
+    radial-gradient(ellipse at 55% 58%, rgba(155, 115, 60, 0.14) 0%, transparent 72%);
+  filter: blur(48px);
+  opacity: 0.10;
+  animation: driftFive 38s ease-in-out infinite alternate;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   TIER 3 — HOT SPOTS
+   Small, low-blur detail. Bright enough to suggest stellar activity
+   but not so bright they overpower the star field.
+   ═══════════════════════════════════════════════════════════════ */
+
+.orbEight {
+  width: 15rem;
+  height: 15rem;
+  left: 20%;
+  top: 14%;
+  background: radial-gradient(circle, rgba(250, 230, 190, 0.55) 0%, rgba(250, 230, 190, 0.18) 50%, transparent 72%);
+  filter: blur(20px);
+  opacity: 0.15;
+  animation: driftEight 24s ease-in-out infinite alternate;
+}
+
+.orbNine {
+  width: 13rem;
+  height: 13rem;
+  right: 26%;
+  top: 32%;
+  background: radial-gradient(circle, rgba(255, 205, 125, 0.52) 0%, rgba(255, 205, 125, 0.18) 50%, transparent 70%);
+  filter: blur(18px);
+  opacity: 0.14;
+  animation: driftNine 30s ease-in-out infinite alternate;
+}
+
+.orbTen {
+  width: 12rem;
+  height: 12rem;
+  right: 16%;
+  bottom: 24%;
+  background: radial-gradient(circle, rgba(228, 140, 62, 0.52) 0%, rgba(228, 140, 62, 0.18) 50%, transparent 68%);
+  filter: blur(16px);
+  opacity: 0.15;
+  animation: driftTen 26s ease-in-out infinite alternate;
+}
+
+/* ─── Keyframes — asymmetric scale (X ≠ Y) makes clouds read as gas
+   shifting rather than a sticker scaling up. ─────────────────────── */
+
+@keyframes driftOne {
+  from { transform: translate(0, 0) scale(1, 1); }
+  to   { transform: translate(5rem, -6rem) scale(1.07, 0.96); }
+}
+
+@keyframes driftTwo {
+  from { transform: translate(0, 0) scale(1, 1); }
+  to   { transform: translate(-4rem, 5rem) scale(0.95, 1.08); }
+}
+
+@keyframes driftThree {
+  from { transform: translate(0, 0) scale(1, 1); }
+  to   { transform: translate(-5rem, -4rem) scale(1.06, 0.97); }
+}
+
+@keyframes driftFour {
+  from { transform: translate(0, 0) scale(1, 1); }
+  to   { transform: translate(4rem, 6rem) scale(0.96, 1.05); }
+}
+
+@keyframes driftFive {
+  from { transform: translate(0, 0) scale(1, 1); }
+  to   { transform: translate(-3rem, -5rem) scale(1.05, 0.98); }
+}
+
+@keyframes driftSix {
+  from { transform: translate(0, 0) scale(1, 1); }
+  to   { transform: translate(-7rem, 6rem) scale(1.02, 0.99); }
+}
+
+@keyframes driftSeven {
+  from { transform: translate(0, 0) scale(1, 1); }
+  to   { transform: translate(5rem, -6rem) scale(0.99, 1.03); }
+}
+
+@keyframes driftEight {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(3rem, -4rem) scale(1.07); }
+}
+
+@keyframes driftNine {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(-3rem, 3rem) scale(1.08); }
+}
+
+@keyframes driftTen {
+  from { transform: translate(0, 0) scale(1); }
+  to   { transform: translate(2rem, -3rem) scale(1.06); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbOne, .orbTwo, .orbThree, .orbFour, .orbFive,
+  .orbSix, .orbSeven, .orbEight, .orbNine, .orbTen {
+    animation: none;
+  }
+}

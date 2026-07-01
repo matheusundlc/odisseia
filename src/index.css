@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap");
+
+/* Design tokens — importar primeiro */
+@import "./styles/odisseia.css";
+
+/* Tipografia global */
+@import "./styles/typography.css";
+
+/* Fundo — arquivo vazio, mantido como placeholder */
+@import "./styles/background.css";
+
+/* Keyframes de animação — arquivo de referência */
+@import "./styles/animations.css";
+
+/* Componentes de card das páginas internas */
+@import "./styles/cards.css";
+
+/* Sidebar das páginas internas */
+@import "./styles/sidebar.css";
+
+/* Layout e utilitários globais */
+@import "./styles/global.css";

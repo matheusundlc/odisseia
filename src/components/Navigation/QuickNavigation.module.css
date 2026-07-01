@@ -1,0 +1,133 @@
+.wrapper {
+  position: fixed;
+  top: 1.35rem;
+  right: 1.35rem;
+  z-index: 20;
+}
+
+.toggle {
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  cursor: pointer;
+  color: var(--text-primary);
+  transition: border-color 0.4s var(--ease);
+}
+
+.toggle:hover {
+  border-color: var(--border-strong);
+}
+
+.toggle span {
+  display: block;
+  width: 0.9rem;
+  height: 1px;
+  background: var(--text-primary);
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 0.7rem);
+  right: 0;
+  min-width: 240px;
+  padding: 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: rgba(8, 9, 12, 0.94);
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+/* Linha com scroll-label + expand-link */
+.row {
+  display: flex;
+  align-items: center;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.link {
+  flex: 1;
+  border: none;
+  background: transparent;
+  text-align: left;
+  color: var(--text-secondary);
+  padding: 0.7rem 0.8rem;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  letter-spacing: 0.01em;
+  transition: background 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.link:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+}
+
+/* ↗ abre a rota full-page */
+.expand {
+  padding: 0.7rem 0.7rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  flex-shrink: 0;
+  transition: color 0.4s var(--ease), background 0.4s var(--ease);
+  border-radius: 0 0.75rem 0.75rem 0;
+}
+
+.expand:hover {
+  color: var(--bronze-light);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* Hover row inteiro para deixar o ↗ visível */
+.row:hover .expand {
+  color: var(--text-secondary);
+}
+
+/* --- Rodapé do painel: toggle de idioma --- */
+
+.langRow {
+  border-top: 1px solid var(--border);
+  margin-top: 0.2rem;
+  padding-top: 0.4rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.langToggle {
+  all: unset;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  padding: 0.35rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.langToggle:hover {
+  border-color: var(--border-strong);
+  color: var(--text-secondary);
+}
+
+/* Garante que o painel não vaze para fora da tela em dispositivos estreitos */
+@media (max-width: 380px) {
+  .panel {
+    min-width: calc(100vw - 2.7rem);
+  }
+}

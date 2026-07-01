@@ -1,0 +1,137 @@
+.container {
+  width: min(960px, 100%);
+}
+
+.title {
+  margin: 0 0 0.3rem;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  margin: 0;
+  font-family: var(--font-ui);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  letter-spacing: 0.01em;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 1rem;
+}
+
+/* --- Day cards --- */
+
+.dayCard {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  min-height: 140px;
+  transition: border-color 0.4s var(--ease);
+}
+
+.dayCard.today {
+  border-color: var(--border-accent);
+  background: rgba(200, 155, 99, 0.08);
+}
+
+.dayName {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bronze-light);
+}
+
+/* --- Subject list --- */
+
+.subjectList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex: 1;
+}
+
+.subjectItem {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  font-family: var(--font-ui);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.removeBtn {
+  all: unset;
+  opacity: 0.5;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding-left: 0.3rem;
+  flex-shrink: 0;
+  transition: opacity 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.removeBtn:hover {
+  opacity: 1;
+  color: var(--danger);
+}
+
+.removeBtn:focus-visible {
+  opacity: 1;
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}
+
+.emptySlot {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* --- Input and add button --- */
+
+.addInput {
+  background: rgba(3, 4, 5, 0.7);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.5rem;
+  outline: none;
+  width: 100%;
+  margin-top: auto;
+}
+
+.addBtn {
+  all: unset;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  margin-top: auto;
+  transition: color 0.4s var(--ease);
+}
+
+.addBtn:hover {
+  color: var(--bronze-light);
+}
+
+.addBtn:focus-visible {
+  outline: 1px solid var(--border-accent);
+  outline-offset: 2px;
+}
